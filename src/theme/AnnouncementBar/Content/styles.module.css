@@ -1,0 +1,12 @@
+.content {
+  padding: 0.25rem 0.75rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.link,
+.link:hover {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+}

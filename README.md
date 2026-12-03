@@ -2,7 +2,9 @@
 
 支持 Android、iOS、MacOS、Windows 平台的 Subsonic/Navidrome/Jellyfin/Emby/AudioStation/Plex 客户端。
 
-> 此仓库已归档，目前正在全力开发音流新版本。
+> **音流 2.0 已上架。** [访问新版官网](https://app.musiver.cn/zh-Hans/) · [在 App Store 下载](https://apps.apple.com/cn/app/id6811009568)
+>
+> 此仓库保留音流 1.x 的文档和下载。
 
 **新版本问题可前往 https://github.com/liuyincs/musiver 反馈，复现步骤越详细，越容易解决您的问题。**
 
@@ -14,7 +16,7 @@
 
 如果在使用中发现问题或有任何建议，可以在 **Issues** 栏目下新建问题，尽量描述清楚问题出现的步骤，有条件请提供截图。
 
-## 下载
+## 旧版下载
 
 软件官网：[music.aqzscn.cn](https://music.aqzscn.cn/)
 

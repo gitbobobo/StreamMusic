@@ -2,6 +2,10 @@
 
 A Subsonic/Navidrome/Jellyfin/Emby/AudioStation/Plex client for Android, iOS, macOS, and Windows platforms.
 
+> **Musiver 2.0 is now available.** [Visit the new website](https://app.musiver.cn/) · [Download on the App Store](https://apps.apple.com/app/id6811009568)
+>
+> This repository hosts documentation and downloads for Stream Music 1.x.
+
 [简体中文](./README.md) | English
 
 ![](https://oss2.aqzscn.cn/resource/blog/img/2024/60b87-ca3fefb87f148b5c03ecf069fb1f95ab.png)
@@ -10,7 +14,7 @@ A Subsonic/Navidrome/Jellyfin/Emby/AudioStation/Plex client for Android, iOS, ma
 
 For bug reports or suggestions, please create an issue under **Issues** with detailed steps and screenshots if possible.
 
-## Download
+## Legacy downloads
 
 Official Website: [music.aqzscn.cn](https://music.aqzscn.cn/)
 

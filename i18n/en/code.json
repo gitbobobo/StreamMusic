@@ -158,6 +158,12 @@
     "message": "warning",
     "description": "The default label used for the Warning admonition (:::warning)"
   },
+  "announcement.musiver2.launch": {
+    "message": "Musiver 2.0 is now available. The launch offer is live."
+  },
+  "announcement.musiver2.website": {
+    "message": "Visit the new website"
+  },
   "theme.AnnouncementBar.closeButtonAriaLabel": {
     "message": "Close",
     "description": "The ARIA label for close button of announcement bar"

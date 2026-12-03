@@ -72,6 +72,13 @@ const config = {
     ({
       // Replace with your project's social card
       image: "img/docusaurus-social-card.jpg",
+      announcementBar: {
+        id: "musiver-2-launch",
+        content: "音流 2.0 已上架，优惠活动进行中。",
+        backgroundColor: "#e6f0ff",
+        textColor: "#0c3e75",
+        isCloseable: false,
+      },
       navbar: {
         title: "音流",
         logo: {
