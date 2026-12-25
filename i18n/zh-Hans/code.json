@@ -158,6 +158,12 @@
     "message": "标签：",
     "description": "The label alongside a tag list"
   },
+  "announcement.musiver2.launch": {
+    "message": "音流 2.0 已上架，更多平台支持，更多易用功能，欢迎体验。"
+  },
+  "announcement.musiver2.website": {
+    "message": "访问新版官网"
+  },
   "theme.AnnouncementBar.closeButtonAriaLabel": {
     "message": "关闭",
     "description": "The ARIA label for close button of announcement bar"

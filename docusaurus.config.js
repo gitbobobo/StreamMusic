@@ -74,7 +74,7 @@ const config = {
       image: "img/docusaurus-social-card.jpg",
       announcementBar: {
         id: "musiver-2-launch",
-        content: "音流 2.0 已上架，优惠活动进行中。",
+        content: "音流 2.0 已上架，更多平台支持，更多易用功能，欢迎体验。",
         backgroundColor: "#e6f0ff",
         textColor: "#0c3e75",
         isCloseable: false,
